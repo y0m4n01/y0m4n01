@@ -18,8 +18,8 @@ IT Support dengan pengalaman **deployment laptop & perangkat endpoint di lingkun
 ---
 
 ### 💼 Pengalaman Utama
-- **IT Support (Desktop & Endpoint Deployment)** — *PT Mitra Integrasi Informatika (assigned at PT Indosat Ooredoo Hutchison Tbk)* *(Nov 2026 – Sekarang)*
-  - Deployment `81+` unit laptop korporat siap pakai (*initial setup*, migrasi data, *join domain*, penyesuaian hak akses).
+- **IT Support (Desktop & Endpoint Deployment)** — *PT Mitra Integrasi Informatika (assigned at PT Indosat Ooredoo Hutchison Tbk)* *(Nov 2026 – Des 2026)*
+  - Deployment `116+` unit laptop korporat siap pakai (*initial setup*, migrasi data, *join domain*, penyesuaian hak akses).
   - Instalasi agen keamanan & manajemen endpoint (`Trend Micro`, `ManageEngine`, `SecureConnector NAC`, `Trellix Agent & DLP`) serta enkripsi **BitLocker**.
   - Konfigurasi **Microsoft 365** (`OneDrive`, `Outlook` `.pst`/`.ost`, `Teams`), **Cisco AnyConnect VPN**, network drive, printer, BIOS & *System Restore*.
 - **Teknisi Komputer & Infrastruktur IT** *(2023 – Sekarang)*
